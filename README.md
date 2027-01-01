@@ -302,6 +302,7 @@ If you find our survey useful for your research, please cite the following paper
 
 | Title | Paper | Code | Dataset | Venue |
 | :--- | :---: | :---: | :---: | :---: |
+| GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents | [Paper](https://arxiv.org/abs/2603.24329) | [GitHub](https://github.com/HATS-ICT/GameplayQA) | [Dataset](https://huggingface.co/datasets/wangyz1999/GameplayQA) | ACL 2026 |
 | Scaling RL to Long Videos | [Paper](https://arxiv.org/abs/2507.07966) | [GitHub](https://github.com/NVLabs/Long-RL) | [Dataset](https://huggingface.co/datasets/LongVideo-Reason/longvideo-reason) | NeurIPS 2025 |
 | AdsQA: Towards Advertisement Video Understanding | [Paper](https://arxiv.org/abs/2509.08621) |  |  |  |
 | CVBench: Evaluating Cross-Video Synergies for Complex Multimodal Understanding and Reasoning | [Paper](https://arxiv.org/abs/2508.19542) |  |  |  |
